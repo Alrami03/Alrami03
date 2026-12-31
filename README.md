@@ -1,16 +1,16 @@
 <h1 align="center">Alrami — Java Backend Developer</h1>
 
 ## Highlights
-· **Current Deployment**:
-· **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, Rabbit MQ, REST API, PostgreSQL, GitLab.
-· **Education:** Master's student in Information Systems
-· **Collaboration:** Open to collaboration on complex backend architectures.
-· **Contact:** Reach out directly at [aasymhanov@mail.ru](mailto:aasymhanov@mail.ru)
+- **Current Deployment:** Backend engineering & REST APIs (in progress)
+- **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
+- **Education:** Master's student in Information Systems
+- **Collaboration:** Open to collaboration on backend architectures and distributed systems
+- **Contact:** Reach out directly at [aasymhanov@mail.ru](mailto:aasymhanov@mail.ru)
 
 <hr>
 
 <div align="center">
-  
+
 ## Socials Array
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alrami-asymkhanov-7a569433b)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/asymhanov)
@@ -23,8 +23,9 @@
 <hr>
 
 <div align="center">
-  
+
 ## Tools & Stack
+
 ### Backend & Databases
 ![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
