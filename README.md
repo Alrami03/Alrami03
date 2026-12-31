@@ -7,26 +7,26 @@
 - **Collaboration:** Open to collaboration on backend architectures and distributed systems
 - **Contact:** Reach out directly at [aasymhanov@mail.ru](mailto:aasymhanov@mail.ru)
 
-<hr>
-
 <div align="center">
 
-## Socials Array
+<br>
+
+**Socials Array**
+
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alrami-asymkhanov-7a569433b)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/asymhanov)
 [![WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/77066423209)
 [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliramiasymhanov@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/asymkhan_999)
 
-</div>
+<br>
 
-<hr>
+**Tools & Stack**
 
-<div align="center">
+<br>
 
-## Tools & Stack
+**Backend & Databases**
 
-### Backend & Databases
 ![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -37,17 +37,21 @@
 ![RabbitMQ](https://img.shields.io/badge/RABBITMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Maven](https://img.shields.io/badge/APACHE_MAVEN-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-### Git, Containers & API
+**Git, Containers & API**
+
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GITLAB-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Swagger](https://img.shields.io/badge/SWAGGER-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
-### Runtime Visibility & Logs
+**Runtime Visibility & Logs**
+
 ![Kibana](https://img.shields.io/badge/KIBANA-005571?style=for-the-badge&logo=kibana&logoColor=white)
 ![Grafana](https://img.shields.io/badge/GRAFANA-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/PROMETHEUS-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+
+<br>
 
 <sub>Documentation & collaboration tools used in projects: Notion, Figma</sub>
 
