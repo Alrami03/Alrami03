@@ -1,4 +1,6 @@
-## Alrami — Java Backend Developer
+<h1 align="center">Alrami — Java Backend Developer</h1>
+
+<hr>
 
 ## Highlights
 · **Current Deployment**:
@@ -7,6 +9,10 @@
 · **Collaboration:** Open to collaboration on complex backend architectures.
 · **Contact:** Reach out directly at [aasymhanov@mail.ru](mailto:aasymhanov@mail.ru)
 
+<hr>
+
+<div align="center">
+  
 ## Socials Array
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alrami-asymkhanov-7a569433b)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/asymhanov)
@@ -14,6 +20,12 @@
 [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliramiasymhanov@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/asymkhan_999)
 
+</div>
+
+<hr>
+
+<div align="center">
+  
 ## Tools & Stack
 ### Backend & Databases
 ![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
@@ -39,3 +51,5 @@
 ![Prometheus](https://img.shields.io/badge/PROMETHEUS-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
 <sub>Documentation & collaboration tools used in projects: Notion, Figma</sub>
+
+</div>
