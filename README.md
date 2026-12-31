@@ -1,6 +1,7 @@
 <h1 align="center">Alrami — Java Backend Developer</h1>
 
-<b>Highlights</b>
+<h3>Highlights</h3>
+
 - **Current Deployment:** Backend engineering & REST APIs (in progress)
 - **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
 - **Education:** Master's student in Information Systems
@@ -11,7 +12,7 @@
 
 <div align="center">
 
-<big><b>Socials Array</b></big>
+<h3>Socials Array</h3>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alrami-asymkhanov-7a569433b)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/asymhanov)
@@ -21,7 +22,7 @@
 
 <hr>
 
-<big><b>Tools & Stack</b></big>
+<h3>Tools & Stack</h3>
 
 <br>
 
