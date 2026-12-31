@@ -1,17 +1,17 @@
 <h1 align="center">Alrami — Java Backend Developer</h1>
 
-## Highlights
+<b>Highlights</b>
 - **Current Deployment:** Backend engineering & REST APIs (in progress)
 - **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
 - **Education:** Master's student in Information Systems
 - **Collaboration:** Open to collaboration on backend architectures and distributed systems
 - **Contact:** Reach out directly at [aasymhanov@mail.ru](mailto:aasymhanov@mail.ru)
 
+<hr>
+
 <div align="center">
 
-<br>
-
-**Socials Array**
+<big><b>Socials Array</b></big>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alrami-asymkhanov-7a569433b)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/asymhanov)
@@ -19,9 +19,9 @@
 [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliramiasymhanov@gmail.com)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/asymkhan_999)
 
-<br>
+<hr>
 
-**Tools & Stack**
+<big><b>Tools & Stack</b></big>
 
 <br>
 
