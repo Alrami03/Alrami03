@@ -2,7 +2,7 @@
 
 <h3>Highlights</h3>
 
-- **Current Deployment:** Backend engineering & REST APIs (in progress)
+- **Current Deployment:** Backend engineering & REST APIs
 - **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
 - **Education:** Master's student in Information Systems
 - **Collaboration:** Open to collaboration on backend architectures and distributed systems
