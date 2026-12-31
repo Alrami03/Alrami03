@@ -1,7 +1,5 @@
 <h1 align="center">Alrami — Java Backend Developer</h1>
 
-<hr>
-
 ## Highlights
 · **Current Deployment**:
 · **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, Rabbit MQ, REST API, PostgreSQL, GitLab.
