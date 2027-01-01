@@ -61,23 +61,27 @@
 
 <br>
 
+<hr>
+
 <details>
-  <summary><h3>📕 Future & Contributed Projects</h3></summary>
+  <summary><strong>📕 Future & Contributed Projects</strong></summary>
 
   <br>
 
-  <a href="https://github.com/Alrami03/future-project-1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-1&theme=radical&hide_border=true" width="49%" alt="Future Project 1" />
+  <a href="https://github.com/Alrami03/java-task-tracker3">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=java-task-tracker3&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="java-task-tracker3" />
   </a>
+  <!-- Раскомментируй и замени repo= на реальные публичные репозитории, когда они появятся:
   <a href="https://github.com/Alrami03/future-project-2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-2&theme=radical&hide_border=true" width="49%" alt="Future Project 2" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-2&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="Future Project 2" />
   </a>
   <a href="https://github.com/Alrami03/future-project-3">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-3&theme=radical&hide_border=true" width="49%" alt="Future Project 3" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-3&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="Future Project 3" />
   </a>
   <a href="https://github.com/Alrami03/future-project-4">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-4&theme=radical&hide_border=true" width="49%" alt="Future Project 4" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-4&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="Future Project 4" />
   </a>
+  -->
 
   <br><br>
 
