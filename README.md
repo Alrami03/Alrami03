@@ -64,7 +64,7 @@
 <hr>
 
 <details>
-  <summary><strong>📕 Future & Contributed Projects</strong></summary>
+  <summary><strong>📕 My Top Open Source Projects</strong></summary>
   <div align="left">
     <ul>
       <li><a href="https://github.com/Alrami03/java-task-tracker3"><strong>java-task-tracker3</strong></a> — актуальный репозиторий трекера задач</li>
