@@ -66,21 +66,13 @@
 <details>
   <summary><strong>📘 My Top Open Source Projects</strong></summary>
   <br>
-  <table width="100%">
-    <tr>
-      <td width="50%" valign="top" bgcolor="#16161e">
-        <a href="https://github.com/Alrami03/java-task-tracker3"><font color="#ff4d6d"><strong>java-task-tracker3</strong></font></a><br><br>
-        <font color="#e6edf3">Актуальный трекер задач на Java: REST API, слоистая архитектура и работа с данными.</font><br><br>
-        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; PostgreSQL</font>
-      </td>
-      <td width="50%" valign="top" bgcolor="#16161e">
-        <a href="https://github.com/Alrami03"><font color="#ff4d6d"><strong>future-integration-service</strong></font></a><br><br>
-        <font color="#e6edf3">Плейсхолдер под следующий проект: Kafka/RabbitMQ, Docker Compose и OpenAPI.</font><br><br>
-        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; Docker</font>
-      </td>
-    </tr>
-  </table>
-  <br>
+  <a href="https://github.com/Alrami03/java-task-tracker3">
+    <img src="./assets/card-java-task-tracker3.svg" width="49%" alt="java-task-tracker3" />
+  </a>
+  <a href="https://github.com/Alrami03">
+    <img src="./assets/card-future-service.svg" width="49%" alt="future-integration-service" />
+  </a>
+  <br><br>
   <a href="https://github.com/Alrami03?tab=repositories&type=fork">
     <img src="https://img.shields.io/badge/CLICK_HERE_FOR_ALL_MY_FORKS-1f2428?style=for-the-badge&logo=git&logoColor=white" alt="All My Forks" />
   </a>
