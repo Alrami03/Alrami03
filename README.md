@@ -30,8 +30,6 @@
 
 <br>
 
-Backend & Databases
-
 **Backend & Databases**
 
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -45,7 +43,7 @@ Backend & Databases
 ![JUnit](https://img.shields.io/badge/JUNIT-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 
-Git, Containers & API
+**Git, Containers & API**
 
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -56,7 +54,7 @@ Git, Containers & API
 ![Notion](https://img.shields.io/badge/NOTION-000000?style=for-the-badge&logo=notion&logoColor=white)
 ![Figma](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-Runtime Visibility & Logs
+**Runtime Visibility & Logs**
 
 ![Prometheus](https://img.shields.io/badge/PROMETHEUS-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/GRAFANA-F46800?style=for-the-badge&logo=grafana&logoColor=white)
