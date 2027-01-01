@@ -56,4 +56,41 @@
 **Runtime Visibility & Logs**
 
 ![Kibana](https://img.shields.io/badge/KIBANA-005571?style=for-the-badge&logo=kibana&logoColor=white)
-![Grafana](
+![Grafana](https://img.shields.io/badge/GRAFANA-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/PROMETHEUS-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+
+<br>
+
+<hr>
+
+<details>
+  <summary><strong>📕 Future & Contributed Projects</strong></summary>
+
+  <br>
+
+  <a href="https://github.com/Alrami03/java-task-tracker3">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=java-task-tracker3&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="java-task-tracker3" />
+  </a>
+  <!-- Раскомментируй и замени repo= на реальные публичные репозитории, когда они появятся:
+  <a href="https://github.com/Alrami03/future-project-2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-2&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="Future Project 2" />
+  </a>
+  <a href="https://github.com/Alrami03/future-project-3">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-3&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="Future Project 3" />
+  </a>
+  <a href="https://github.com/Alrami03/future-project-4">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alrami03&repo=future-project-4&theme=radical&hide_border=true&hide_description=true&show_icons=true" width="49%" alt="Future Project 4" />
+  </a>
+  -->
+
+  <br><br>
+
+  <a href="https://github.com/Alrami03?tab=repositories&type=fork">
+    <img src="https://img.shields.io/badge/CLICK_HERE_FOR_ALL_MY_FORKS-1f2428?style=for-the-badge&logo=git&logoColor=white" alt="All My Forks" />
+  </a>
+
+</details>
+
+<br>
+
+</div>
