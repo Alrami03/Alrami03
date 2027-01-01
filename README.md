@@ -10,7 +10,7 @@
 - Stack: Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
 - Education: Master's student in Information Systems
 - Collaboration: Open to collaboration on backend architectures and distributed systems
-- Contact: Reach out directly at [aliramiasymhanov@gmail.com](mailto:aliramiasymhanov@gmail.com)
+- Contact: Reach out directly at [aasymhanov@mail.ru](mailto:aasymhanov@mail.ru)
 
 <hr>
 
