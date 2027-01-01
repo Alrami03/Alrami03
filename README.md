@@ -68,15 +68,17 @@
   <br>
   <table width="100%">
     <tr>
-      <td width="50%" valign="top" bgcolor="#16161e">
-        <a href="https://github.com/Alrami03/java-task-tracker3"><font color="#ff4d6d"><strong>java-task-tracker3</strong></font></a><br><br>
-        <font color="#e6edf3">Актуальный трекер задач на Java: REST API, слоистая архитектура и работа с данными.</font><br><br>
-        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; PostgreSQL</font>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/Alrami03/java-task-tracker3">java-task-tracker3</a></strong><br>
+        <sub>Актуальный репозиторий трекера задач: REST API, валидация и хранение данных.</sub><br><br>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
       </td>
-      <td width="50%" valign="top" bgcolor="#16161e">
-        <a href="https://github.com/Alrami03"><font color="#ff4d6d"><strong>future-integration-service</strong></font></a><br><br>
-        <font color="#e6edf3">Плейсхолдер под следующий проект: Kafka/RabbitMQ, Docker Compose и OpenAPI.</font><br><br>
-        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; Docker</font>
+      <td width="50%" valign="top">
+        <strong><a href="https://github.com/Alrami03">next-backend-project</a></strong><br>
+        <sub>Заглушка под будущий сервис: асинхронные события, миграции БД и Docker.</sub><br><br>
+        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
       </td>
     </tr>
   </table>
