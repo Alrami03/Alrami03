@@ -1,4 +1,8 @@
-<h1 align="center"> Java Backend Developer</h1>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Java+Backend+Developer;Spring+Boot+%7C+PostgreSQL+%7C+REST+APIs;Building+Reliable+Integration+Services" alt="Typing SVG" />
+  </a>
+</p>
 
 <h3>Highlights</h3>
 
@@ -6,7 +10,7 @@
 - **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
 - **Education:** Master's student in Information Systems
 - **Collaboration:** Open to collaboration on backend architectures and distributed systems
-- **Contact:** Reach out directly at [aasymhanov@mail.ru](mailto:aasymhanov@mail.ru)
+- **Contact:** Reach out directly at [aliramiasymhanov@gmail.com](mailto:aliramiasymhanov@gmail.com)
 
 <hr>
 
