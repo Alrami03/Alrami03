@@ -6,11 +6,11 @@
 
 <h3>Highlights</h3>
 
-- **Current Deployment:** Backend engineering & REST APIs
-- **Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
-- **Education:** Master's student in Information Systems
-- **Collaboration:** Open to collaboration on backend architectures and distributed systems
-- **Contact:** Reach out directly at [aliramiasymhanov@gmail.com](mailto:aliramiasymhanov@gmail.com)
+- Current Deployment: Backend engineering & REST APIs
+- Stack: Java, Spring Boot, Spring Data JPA, Hibernate, Docker, Apache Kafka, RabbitMQ, REST API, PostgreSQL, GitLab
+- Education: Master's student in Information Systems
+- Collaboration: Open to collaboration on backend architectures and distributed systems
+- Contact: Reach out directly at [aliramiasymhanov@gmail.com](mailto:aliramiasymhanov@gmail.com)
 
 <hr>
 
@@ -30,7 +30,7 @@
 
 <br>
 
-**Backend & Databases**
+Backend & Databases
 
 ![IntelliJ IDEA](https://img.shields.io/badge/INTELLIJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -42,7 +42,7 @@
 ![RabbitMQ](https://img.shields.io/badge/RABBITMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Maven](https://img.shields.io/badge/APACHE_MAVEN-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-**Git, Containers & API**
+Git, Containers & API
 
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -53,7 +53,7 @@
 ![Notion](https://img.shields.io/badge/NOTION-000000?style=for-the-badge&logo=notion&logoColor=white)
 ![Figma](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-**Runtime Visibility & Logs**
+Runtime Visibility & Logs
 
 ![Kibana](https://img.shields.io/badge/KIBANA-005571?style=for-the-badge&logo=kibana&logoColor=white)
 ![Grafana](https://img.shields.io/badge/GRAFANA-F46800?style=for-the-badge&logo=grafana&logoColor=white)
@@ -66,37 +66,17 @@
 <details>
   <summary><strong>📘 My Top Open Source Projects</strong></summary>
   <br>
-  <table width="100%" style="border-collapse: separate; border-spacing: 12px; margin-top: 5px;">
+  <table width="100%">
     <tr>
-      <!-- Карточка 1 -->
-      <td width="50%" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 18px 20px; text-align: left; vertical-align: top; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
-        <div style="margin-bottom: 8px;">
-          <a href="https://github.com/Alrami03/java-task-tracker3" style="text-decoration: none; font-size: 16px; font-weight: 600; color: #ff527b;">
-            java-task-tracker3
-          </a>
-        </div>
-        <p style="color: #c9d1d9; font-size: 13.5px; line-height: 1.45; margin: 0 0 16px 0; min-height: 42px;">
-          Актуальный трекер задач на Java: REST API, слоистая архитектура и работа с данными.
-        </p>
-        <div style="font-size: 12.5px; color: #8b949e; display: flex; align-items: center;">
-          <span style="display: inline-block; width: 12px; height: 12px; background-color: #b07219; border-radius: 50%; margin-right: 6px; vertical-align: middle;"></span>
-          <span style="vertical-align: middle;">Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; PostgreSQL</span>
-        </div>
+      <td width="50%" valign="top" bgcolor="#16161e">
+        <a href="https://github.com/Alrami03/java-task-tracker3"><font color="#ff4d6d"><strong>java-task-tracker3</strong></font></a><br><br>
+        <font color="#e6edf3">Актуальный трекер задач на Java: REST API, слоистая архитектура и работа с данными.</font><br><br>
+        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; PostgreSQL</font>
       </td>
-      <!-- Карточка 2 -->
-      <td width="50%" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 18px 20px; text-align: left; vertical-align: top; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
-        <div style="margin-bottom: 8px;">
-          <a href="https://github.com/Alrami03" style="text-decoration: none; font-size: 16px; font-weight: 600; color: #ff527b;">
-            future-integration-service
-          </a>
-        </div>
-        <p style="color: #c9d1d9; font-size: 13.5px; line-height: 1.45; margin: 0 0 16px 0; min-height: 42px;">
-          Плейсхолдер под следующий проект: Kafka/RabbitMQ, Docker Compose и OpenAPI.
-        </p>
-        <div style="font-size: 12.5px; color: #8b949e; display: flex; align-items: center;">
-          <span style="display: inline-block; width: 12px; height: 12px; background-color: #b07219; border-radius: 50%; margin-right: 6px; vertical-align: middle;"></span>
-          <span style="vertical-align: middle;">Java &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; Docker</span>
-        </div>
+      <td width="50%" valign="top" bgcolor="#16161e">
+        <a href="https://github.com/Alrami03"><font color="#ff4d6d"><strong>future-integration-service</strong></font></a><br><br>
+        <font color="#e6edf3">Плейсхолдер под следующий проект: Kafka/RabbitMQ, Docker Compose и OpenAPI.</font><br><br>
+        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; Docker</font>
       </td>
     </tr>
   </table>
