@@ -66,17 +66,37 @@
 <details>
   <summary><strong>📘 My Top Open Source Projects</strong></summary>
   <br>
-  <table width="100%">
+  <table width="100%" style="border-collapse: separate; border-spacing: 12px; margin-top: 5px;">
     <tr>
-      <td width="50%" valign="top" bgcolor="#16161e">
-        <a href="https://github.com/Alrami03/java-task-tracker3"><font color="#ff4d6d"><strong>java-task-tracker3</strong></font></a><br><br>
-        <font color="#e6edf3">Актуальный трекер задач на Java: REST API, слоистая архитектура и работа с данными.</font><br><br>
-        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; PostgreSQL</font>
+      <!-- Карточка 1 -->
+      <td width="50%" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 18px 20px; text-align: left; vertical-align: top; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
+        <div style="margin-bottom: 8px;">
+          <a href="https://github.com/Alrami03/java-task-tracker3" style="text-decoration: none; font-size: 16px; font-weight: 600; color: #ff527b;">
+            java-task-tracker3
+          </a>
+        </div>
+        <p style="color: #c9d1d9; font-size: 13.5px; line-height: 1.45; margin: 0 0 16px 0; min-height: 42px;">
+          Актуальный трекер задач на Java: REST API, слоистая архитектура и работа с данными.
+        </p>
+        <div style="font-size: 12.5px; color: #8b949e; display: flex; align-items: center;">
+          <span style="display: inline-block; width: 12px; height: 12px; background-color: #b07219; border-radius: 50%; margin-right: 6px; vertical-align: middle;"></span>
+          <span style="vertical-align: middle;">Java &nbsp;·&nbsp; Spring Boot &nbsp;·&nbsp; PostgreSQL</span>
+        </div>
       </td>
-      <td width="50%" valign="top" bgcolor="#16161e">
-        <a href="https://github.com/Alrami03"><font color="#ff4d6d"><strong>future-integration-service</strong></font></a><br><br>
-        <font color="#e6edf3">Плейсхолдер под следующий проект: Kafka/RabbitMQ, Docker Compose и OpenAPI.</font><br><br>
-        <font color="#8b949e">🟠 Java &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; Docker</font>
+      <!-- Карточка 2 -->
+      <td width="50%" style="background-color: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 18px 20px; text-align: left; vertical-align: top; box-shadow: 0 1px 3px rgba(0,0,0,0.12);">
+        <div style="margin-bottom: 8px;">
+          <a href="https://github.com/Alrami03" style="text-decoration: none; font-size: 16px; font-weight: 600; color: #ff527b;">
+            future-integration-service
+          </a>
+        </div>
+        <p style="color: #c9d1d9; font-size: 13.5px; line-height: 1.45; margin: 0 0 16px 0; min-height: 42px;">
+          Плейсхолдер под следующий проект: Kafka/RabbitMQ, Docker Compose и OpenAPI.
+        </p>
+        <div style="font-size: 12.5px; color: #8b949e; display: flex; align-items: center;">
+          <span style="display: inline-block; width: 12px; height: 12px; background-color: #b07219; border-radius: 50%; margin-right: 6px; vertical-align: middle;"></span>
+          <span style="vertical-align: middle;">Java &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; Docker</span>
+        </div>
       </td>
     </tr>
   </table>
